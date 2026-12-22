@@ -14,3 +14,5 @@ Kabinin yüksekliği ultrasonik sensörle ölçülür.
 ## Çalışma mantığı
 Kabin hedef katın altındaysa motor yukarı, üstündeyse aşağı döner.
 Hedefe yaklaşık 1 cm kala durur.
+
+https://github.com/user-attachments/assets/45fac142-1fac-44a0-b2de-fe98cfa316b5
